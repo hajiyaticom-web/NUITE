@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1796941631497,
+      "tag": "0000_create_nuite_store",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1796941647292,
+      "tag": "0001_product_images_read_policy",
+      "breakpoints": true
+    }
+  ]
+}
